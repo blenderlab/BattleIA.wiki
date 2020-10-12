@@ -1,3 +1,12 @@
+## From Clients to Server ##
+
+### Starting a new Bot 
+ 
+**Used for** : sending a message to the server when the bot wants to join the game  
+**Type** : Standard Websocket  
+**Size** : One string  
+**Description** :  
+ws://[server IP]:[serverPort]/bot
 
 
 ## From Server to Viewer
