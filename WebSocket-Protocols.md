@@ -25,7 +25,7 @@
 
 ### Presentation packet
 
-**Used for** : Before starting to play, the server requests it's friendly name from the client using this packet. Afterwards, this packet serves no purpose 
+**Used for** : Before starting to play, the server requests it's friendly name from the client using this packet. Afterwards, this packet serves no purpose  
 **Type** : Buffer of bytes  
 **Size** : 1 bytes  
 **Description** :   
