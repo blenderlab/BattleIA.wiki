@@ -1,3 +1,3 @@
 Welcome to the BattleIA wiki!
 
-  * Websocket Protocols
+  * [WebSocket protocols](https://github.com/blenderlab/BattleIA/wiki/WebSocket-Protocols)
