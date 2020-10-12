@@ -21,6 +21,8 @@
   * byte[1] : integer : X position
   * byte[2] : integer : Y position
 
+## From Server to Client
+
 ### Presentation packet
 
 **Used for** : Before starting to play, the server requests it's friendly name from the client using this packet. Afterwards, this packet serves no purpose 
