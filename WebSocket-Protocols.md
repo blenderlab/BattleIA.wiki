@@ -6,7 +6,7 @@
 **Type** : Standard Websocket  
 **Size** : One string  
 **Description** :  
-ws://[server IP]:[serverPort]/bot
+`ws://[server IP]:[serverPort]/bot`
 
 
 ## From Server to Viewer
